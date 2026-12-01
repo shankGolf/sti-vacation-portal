@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: sti
+      POSTGRES_PASSWORD: sti
+      POSTGRES_DB: sti_pto
+    ports:
+      - "5432:5432"
+    volumes:
+      - sti_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sti -d sti_pto"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sti_pg:

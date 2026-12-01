@@ -1,0 +1,10 @@
+process.env.NODE_ENV = "test";
+process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? "postgres://sti:sti@localhost:5432/sti_pto_test";
+process.env.SESSION_SECRET = "test-secret";
+process.env.DEV_AUTH_BYPASS = "false";
+process.env.SEED_DEMO = "false";
+process.env.EMAIL_PROVIDER = "console";
+process.env.GOOGLE_CALENDAR_SYNC = "false";
+process.env.APP_BASE_URL = "http://localhost:5173";
+process.env.HOURS_PER_DAY = "8";
+process.env.HOSTED_DOMAIN = "setxind.com";

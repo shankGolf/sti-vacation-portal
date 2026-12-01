@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0f2740"/>
+  <path d="M6 22.5h20" stroke="#e3a008" stroke-width="1.6"/>
+  <text x="16" y="18" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#f7f3ea" font-weight="600">STI</text>
+</svg>
